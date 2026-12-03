@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Mykyta Cherviakov builds and maintains WordPress websites, from Figma and HTML to hosting, launch, and technical SEO.">
-  <meta name="theme-color" content="#f5f4ed">
+  <meta name="theme-color" content="#0a0c16">
   <title>Mykyta Cherviakov — WordPress Developer</title>
   <link rel="canonical" href="https://enograten.github.io/">
   <link rel="stylesheet" href="assets/style.css">
@@ -14,7 +14,7 @@
   <a class="skip-link" href="#hero">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#hero"><span class="brand-mark" aria-hidden="true">M</span> Mykyta Cherviakov</a>
+      <a class="brand" href="#hero"><span class="brand-mark" aria-hidden="true">N</span> Nikita<span class="brand-accent">.dev</span></a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#skills">Services</a>
@@ -27,8 +27,8 @@
   <main>
     <section class="hero shell" id="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Freelance WordPress developer</p>
-        <h1 id="hero-title">WordPress sites<br class="desktop-break"> built to <em>launch.</em></h1>
+        <p class="eyebrow">Mykyta Cherviakov <span aria-hidden="true">/</span> Freelance developer</p>
+        <h1 id="hero-title"><em>WordPress</em><br>from brief<br>to launch.</h1>
         <p class="intro">I’m Mykyta. I build responsive websites from Figma, existing HTML, or a brief. I handle the theme, hosting, and domain, and help keep the site running after launch.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
@@ -42,7 +42,10 @@
 
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="shell about-inner">
-        <h2 id="about-title">About me</h2>
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title">From first page to newsroom.</h2>
+        </div>
         <div>
           <p>I build and maintain WordPress sites, from landing pages to large news websites. I turn existing HTML into editable themes, so editors can update content themselves.</p>
           <p>I’ve worked in front-end development and WordPress, including at Boosta. Since April 2026, I’ve been working independently from Kyiv, Ukraine.</p>
@@ -54,14 +57,17 @@
       <h2 id="skills-title">How I can help</h2>
       <div class="services-grid">
         <article class="service">
+          <span class="service-icon" aria-hidden="true">W</span>
           <h3>WordPress development</h3>
           <p>Custom themes and plugins, edits to existing themes, and dynamic content with ACF.</p>
         </article>
         <article class="service">
+          <span class="service-icon" aria-hidden="true">&lt;/&gt;</span>
           <h3>Front-end &amp; launch</h3>
           <p>Responsive builds from Figma or HTML, cross-browser testing, hosting setup, and domain configuration.</p>
         </article>
         <article class="service">
+          <span class="service-icon" aria-hidden="true">↗</span>
           <h3>Maintenance &amp; SEO</h3>
           <p>Layout and functionality fixes, PageSpeed Insights, and indexing checks in Google Search Console.</p>
         </article>
@@ -72,9 +78,9 @@
       <h2 id="projects-title">Selected projects</h2>
       <div class="project-grid">
         <article class="project">
-          <a class="project-preview" href="assets/img/glitchnetix.webp" data-project-preview aria-label="Preview Glitchnetix">
+          <a class="project-preview" href="assets/img/glitchnetix-full.webp" data-project-preview="Glitchnetix" aria-label="Preview Glitchnetix">
             <img src="assets/img/glitchnetix.webp" width="1440" height="912" alt="Glitchnetix home page with Spanish-language comparison cards" loading="lazy" decoding="async">
-            <span class="preview-icon" aria-hidden="true">↗</span>
+            <span class="preview-label" aria-hidden="true">View screenshot ↗</span>
           </a>
           <div class="project-copy">
             <p class="project-type">WordPress <span aria-hidden="true">·</span> Archived preview</p>
@@ -83,9 +89,9 @@
           </div>
         </article>
         <article class="project">
-          <a class="project-preview" href="assets/img/pokies-dreamland.webp" data-project-preview aria-label="Preview Pokies Dreamland">
+          <a class="project-preview" href="assets/img/pokies-dreamland-full.webp" data-project-preview="Pokies Dreamland" aria-label="Preview Pokies Dreamland">
             <img src="assets/img/pokies-dreamland.webp" width="1440" height="912" alt="Pokies Dreamland home page with its hotel guide introduction" loading="lazy" decoding="async">
-            <span class="preview-icon" aria-hidden="true">↗</span>
+            <span class="preview-label" aria-hidden="true">View screenshot ↗</span>
           </a>
           <div class="project-copy">
             <p class="project-type">Figma to HTML <span aria-hidden="true">·</span> Responsive</p>
@@ -95,9 +101,9 @@
           </div>
         </article>
         <article class="project">
-          <a class="project-preview" href="assets/img/domain.webp" data-project-preview aria-label="Preview Domain">
+          <a class="project-preview" href="assets/img/domain-full.webp" data-project-preview="Domain" aria-label="Preview Domain">
             <img src="assets/img/domain.webp" width="1440" height="912" alt="Domain home page over a neon city skyline" loading="lazy" decoding="async">
-            <span class="preview-icon" aria-hidden="true">↗</span>
+            <span class="preview-label" aria-hidden="true">View screenshot ↗</span>
           </a>
           <div class="project-copy">
             <p class="project-type">HTML <span aria-hidden="true">·</span> SCSS</p>
@@ -121,10 +127,22 @@
     </div>
   </footer>
 
-  <dialog class="preview-dialog" aria-label="Project screenshot">
-    <form method="dialog">
-      <button class="close-preview" aria-label="Close preview" autofocus>×</button>
-    </form>
+  <dialog class="preview-dialog" aria-labelledby="preview-title" aria-describedby="preview-hint">
+    <div class="preview-panel">
+      <div class="preview-header">
+        <div>
+          <h2 id="preview-title">Project screenshot</h2>
+          <p id="preview-hint">Scroll to see the full page</p>
+        </div>
+        <div class="preview-actions">
+          <button class="zoom-preview" type="button" aria-pressed="false" aria-label="Zoom screenshot">Zoom in</button>
+          <form method="dialog">
+            <button class="close-preview" aria-label="Close preview" autofocus>×</button>
+          </form>
+        </div>
+      </div>
+      <div class="preview-scroll" tabindex="0" role="region" aria-label="Full-page screenshot"></div>
+    </div>
   </dialog>
 </body>
 </html>
